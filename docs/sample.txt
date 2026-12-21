@@ -1,0 +1,2 @@
+# Synthetic QA fixture. No working credentials.
+postgres://fixture:0bbveu33u1fb3zud@db.example.invalid:5432/dummy
