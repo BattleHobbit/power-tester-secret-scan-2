@@ -1,0 +1,5 @@
+# Synthetic QA fixture. No working credentials.
+http://example.invalid
+Authorization: Bearer 6skeesjcehzqt1tn5r8fvplpi5s9lnz
+Authorization: Bearer NOTAREALVALUE
+ionic_token = "ion_lu4dw59p8mxet2ik1msejnzrn3c3ppmia4216h2bc4"
