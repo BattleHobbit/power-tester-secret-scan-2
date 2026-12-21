@@ -1,0 +1,4 @@
+# Synthetic QA fixture. No working credentials.
+GET /demo HTTP/1.1
+Host: example.invalid
+Authorization: Bearer yhhjrs26vciu97vefw4
